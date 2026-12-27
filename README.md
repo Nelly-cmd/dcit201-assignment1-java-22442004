@@ -84,3 +84,5 @@ Notification n = new Notification("0241234567", "Test");
 1 error
 Explanation: Explanation
 Notification is an abstract class because it represents an incomplete general concept—it cannot be instantiated directly until a subclass implements its abstract methods (getChannel(), isValidRecipient(), getCost()). It is an abstract class rather than an interface because all notifications share state (recipient, message) and a common workflow (public final String send()). Schedulable is an interface because scheduling is an optional capability not shared by every notification type (PushNotification does not implement it).
+## AI Tool Usage Statement
+I used Gemini (Google's AI assistant) to help break down the assignment requirements, understand Git/GitHub and command-line workflows, troubleshoot VS Code Java language server errors, and review my Java code and terminal outputs for correctness. All code was compiled, tested, and verified on my own computer, and I can explain every line during the lab demo.
