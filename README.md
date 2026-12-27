@@ -43,3 +43,23 @@ public String getRegistrationNumber()
   overridden method is final
 1 error
 Explanation: getRegistrationNumber() is declared as final in Vehicle. In Java, a final method cannot be overridden by any subclass. This prevents subclasses like Taxi from altering a vehicle's unique registration number, ensuring the identity returned is always consistent with what was set when the object was created.
+### Question 3: Polymorphism (`q3-polymorphism`)
+#### Output
+--- Staff List ---
+STF-001 | Freda Adjoa | Salaried | GHS 4500.00
+STF-002 | Kwabena Desmond | Hourly | GHS 4562.50
+STF-003 | Mabel Pomaa | Commission | GHS 3200.00
+STF-004 | Kofi Asante | Intern | GHS 1200.00
+
+Total Payroll: GHS 13462.50
+Default Bonus (10%) for Freda Adjoa: GHS 450.00
+Custom Bonus (15%) for Freda Adjoa: GHS 675.00
+
+--- Descriptions ---
+Freda Adjoa is on a fixed amount.
+Kwabena Desmond worked 175.0 hours.
+Mabel Pomaa made GHS 15000.00 in sales.
+Kofi Asante is on a fixed amount.
+Compile-time polymorphism (method overloading): Shown in Payroll.java by the two calculateBonus methods—calculateBonus(Employee e) and calculateBonus(Employee e, double percent). They share the same name but have different parameter lists, so the Java compiler decides which one to call based on the arguments passed.
+
+Run-time polymorphism (method overriding): Shown by calculatePay() and getRole() in Employee and its subclasses (HourlyEmployee, CommissionEmployee, and Intern). Even though the array type is Employee[], Java checks the actual object type at runtime and calls that subclass's overridden version of calculatePay() and getRole(). Because Employee.toString() calls getRole() and calculatePay() instead of reading fields directly, each employee prints its own role and calculated pay.
