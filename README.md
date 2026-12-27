@@ -31,3 +31,15 @@ Fare for 20 km: GHS 55.00
 
 Reg: GE-9901-25 | Capacity: 32 | Company: VIP Jeoun | Wi-Fi: Yes
 Fare for 20 km: GHS 90.00
+Taxi.java:26: error: getRegistrationNumber() in Taxi cannot override 
+### Class Hierarchy
+Vehicle
+Trotro
+Taxi
+IntercityBus
+VipBusgetRegistrationNumber() in Vehicle
+public String getRegistrationNumber() 
+              ^
+  overridden method is final
+1 error
+Explanation: getRegistrationNumber() is declared as final in Vehicle. In Java, a final method cannot be overridden by any subclass. This prevents subclasses like Taxi from altering a vehicle's unique registration number, ensuring the identity returned is always consistent with what was set when the object was created.
