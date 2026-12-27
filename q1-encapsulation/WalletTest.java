@@ -2,8 +2,8 @@
 
 public class WalletTest {
     public static void main(String[] args) {
-        MoMoWallet nelson = new MoMoWallet("Ama Mensah", "0556078899", "1998");
-        MoMoWallet kwame = new MoMoWallet("Kwame Boateng", "0209876543", "4321");
+        MoMoWallet nelson = new MoMoWallet("Nelson Yeboah", "0241234567", "1234");
+        MoMoWallet kwame = new MoMoWallet("Kwame Boateng", "0209876543", "1234");
 
         // 1. Valid and invalid deposit
         System.out.println("Valid deposit (6000): " + nelson.deposit(6000.0));
