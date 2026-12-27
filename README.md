@@ -79,3 +79,8 @@ Total Cost: GHS 0.15
 [SMS] Scheduled to 0209876543 for 2026-11-15 09:00
 [Email] Scheduled to student@ug.edu.gh for 2026-11-15 09:00
 PS C:\Users\nelso\Desktop\dcit201-assignment1-java-22442004> 
+NotificationTest.java:5: error: Notification is abstract; cannot be instantiated
+Notification n = new Notification("0241234567", "Test");
+1 error
+Explanation: Explanation
+Notification is an abstract class because it represents an incomplete general concept—it cannot be instantiated directly until a subclass implements its abstract methods (getChannel(), isValidRecipient(), getCost()). It is an abstract class rather than an interface because all notifications share state (recipient, message) and a common workflow (public final String send()). Schedulable is an interface because scheduling is an optional capability not shared by every notification type (PushNotification does not implement it).
