@@ -63,3 +63,19 @@ Kofi Asante is on a fixed amount.
 Compile-time polymorphism (method overloading): Shown in Payroll.java by the two calculateBonus methods—calculateBonus(Employee e) and calculateBonus(Employee e, double percent). They share the same name but have different parameter lists, so the Java compiler decides which one to call based on the arguments passed.
 
 Run-time polymorphism (method overriding): Shown by calculatePay() and getRole() in Employee and its subclasses (HourlyEmployee, CommissionEmployee, and Intern). Even though the array type is Employee[], Java checks the actual object type at runtime and calls that subclass's overridden version of calculatePay() and getRole(). Because Employee.toString() calls getRole() and calculatePay() instead of reading fields directly, each employee prints its own role and calculated pay.
+
+### Question 4: Abstraction
+### Output
+--- Sending All ---
+[SMS] To: 0241234567 | Message: "Class moved to Room 204." | Cost: GHS 0.05
+[SMS] To: 0209876543 | Message: "Reminder: DCIT 201 Assignment ..." | Cost: GHS 0.10
+[Email] To: student@ug.edu.gh | Message: "Your lab report has been grade..." | Cost: GHS 0.00
+[Push] To: tok_abc123456789 | Message: "New announcement posted on Sak..." | Cost: GHS 0.00
+[Email] FAILED: Invalid recipient (invalid-email)
+Total Cost: GHS 0.15
+
+--- Scheduling All ---
+[SMS] Scheduled to 0241234567 for 2026-11-15 09:00
+[SMS] Scheduled to 0209876543 for 2026-11-15 09:00
+[Email] Scheduled to student@ug.edu.gh for 2026-11-15 09:00
+PS C:\Users\nelso\Desktop\dcit201-assignment1-java-22442004> 
