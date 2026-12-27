@@ -1,0 +1,19 @@
+// Name: Nelson Amoako Yeboah | Student ID: 22442004 | Question: Q2
+
+public class IntercityBus extends Vehicle {
+    private String company;
+
+    public IntercityBus(String registrationNumber, int capacity, double baseFare, String company) {
+        super(registrationNumber, capacity, baseFare);
+        this.company = company;
+    }
+
+    public String getCompany() {
+        return company;
+    }
+
+    @Override
+    public String getDetails() {
+        return super.getDetails() + " | Company: " + company;
+    }
+}
